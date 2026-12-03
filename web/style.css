@@ -97,9 +97,9 @@ textarea:focus, .go:focus-visible, .chip:focus-visible, .theme:focus-visible, .e
 /* results */
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
-th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
 thead th { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
-td.num, th.num { text-align: right; }
+td.num, th.num { text-align: right; white-space: nowrap; }
 td.win { font-weight: 700; }
 figure { margin: 34px 0 0; background: #FFFFFF; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
 figcaption { color: #55665A; font-size: 0.88rem; margin-top: 8px; }
@@ -139,5 +139,7 @@ figcaption { color: #55665A; font-size: 0.88rem; margin-top: 8px; }
   .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
   nav { display: none; }
   .theme { margin-left: auto; }
+  th, td { padding: 8px 6px; }
+  .split th, .split td { font-size: 0.85rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fill { transition: none; } }
