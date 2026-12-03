@@ -1,0 +1,122 @@
+[
+  {
+    "text": "acha app hai, sab kaam asani se ho jata hai",
+    "expected": "positive",
+    "rnn": {
+      "label": "positive",
+      "conf": 0.7751017212867737
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9751253128051758
+    }
+  },
+  {
+    "text": "app acha nahi hai, har dafa error aata hai",
+    "expected": "negative",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.5235171318054199
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.7103374004364014
+    }
+  },
+  {
+    "text": "not good at all, money stuck for three days",
+    "expected": "negative",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9536543488502502
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9333811402320862
+    }
+  },
+  {
+    "text": "not bad, works fine most of the time",
+    "expected": "positive",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.7818062901496887
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.3544558584690094
+    }
+  },
+  {
+    "text": "pehle acha tha ab bilkul bakwas ho gaya hai",
+    "expected": "negative",
+    "rnn": {
+      "label": "positive",
+      "conf": 0.7945431470870972
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.8399388790130615
+    }
+  },
+  {
+    "text": "paise kat gaye lekin transfer nahi hua",
+    "expected": "negative",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9175172448158264
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9344655275344849
+    }
+  },
+  {
+    "text": "good app but login is very slow sometimes",
+    "expected": "neutral",
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.9449424147605896
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.5748158693313599
+    }
+  },
+  {
+    "text": "never had a single problem, very smooth",
+    "expected": "positive",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.6853405833244324
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.6544478535652161
+    }
+  },
+  {
+    "text": "customer support ne masla hal kar diya shukriya",
+    "expected": "positive",
+    "rnn": {
+      "label": "negative",
+      "conf": 0.8946634531021118
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9974976181983948
+    }
+  },
+  {
+    "text": "theek hai, kuch features ki kami hai",
+    "expected": "neutral",
+    "rnn": {
+      "label": "positive",
+      "conf": 0.911180853843689
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.858704686164856
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "cell": "lstm",
+  "title": "Where the LSTM did better",
+  "points": [
+   "Higher scores on the test set: macro-F1 0.608 against 0.576, accuracy 79.4% against 76.0%. It is ahead on all three classes.",
+   "Long reviews: over 50 tokens the plain RNN falls to 0.509 macro-F1, the LSTM keeps 0.551. Its biggest lead is on 26–50 tokens (0.599 against 0.544).",
+   "Reviews with a negation word (not, never, nahi, nhi…): 0.518 against 0.462. It read “never had a single problem, very smooth” as positive; the RNN said negative.",
+   "When only one model is right, it is the LSTM on 9.1% of test reviews and the RNN on 5.7%."
+  ]
+ },
+ {
+  "cell": "rnn",
+  "title": "Where the plain RNN held up, and where both struggled",
+  "points": [
+   "The RNN trains about 1.8 times faster (32 s against 56 s an epoch on one CPU thread), and on short reviews of 3–10 tokens the gap is small (0.563 against 0.577).",
+   "The two models give the same answer on 82% of test reviews.",
+   "Neutral (3-star) reviews beat both: F1 0.11 and 0.16. Many 3-star reviews read like a complaint or like praise, so the star label is a weak guide here.",
+   "Roman Urdu is harder for both (0.50 and 0.51 against 0.58 and 0.62 in English). It is only 9.5% of the data and spelled many ways (nahi, nhi, nai). Both called “pehle acha tha ab bilkul bakwas ho gaya hai” positive."
+  ]
+ }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "group": "both right",
+    "text": "very bad experience about this chor bazari",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 7,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9549722671508789
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9870091080665588
+    }
+  },
+  {
+    "group": "both right",
+    "text": "today my account showing less amount in my HBL account. and the second I didn't do the other transaction. what the hell is going on.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 25,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.7799880504608154
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.6961227655410767
+    }
+  },
+  {
+    "group": "both right",
+    "text": "Too much ads on app. Literally shame on them",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 9,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9482463002204895
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9981400966644287
+    }
+  },
+  {
+    "group": "both right",
+    "text": "I've bought lot's of products from Daraz such as mobile phones and gadgets. And all the thing I've got in discounted prices which is less then the market rate. That's why I love this app.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 35,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.5921611785888672
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9398437142372131
+    }
+  },
+  {
+    "group": "both right",
+    "text": "most annoying and fazool cash app. takes super long to connect and disconnects so many times. worst app ever. easy paisa and jazz cash way better",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 26,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.8955914974212646
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9985699653625488
+    }
+  },
+  {
+    "group": "both right",
+    "text": "App in terms of user experience, running n operating is very terrible. using in high end mobile still operates slow open slow close slow.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 24,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.950713038444519
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9958244562149048
+    }
+  },
+  {
+    "group": "both right",
+    "text": "opening the gates for the pakistan we really all of your works keep it up",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 15,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.9688340425491333
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.984545111656189
+    }
+  },
+  {
+    "group": "both right",
+    "text": "Top of the notch app among Pakistani Banks App",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 9,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.9443899393081665
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.993274450302124
+    }
+  },
+  {
+    "group": "both right",
+    "text": "One of the best banking in Pakistan... no doubt. my query is that how to change app theme as I tried but it cannot give any other option currently using in light mode.. please do the need full thanks.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 39,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.9461302161216736
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9725281000137329
+    }
+  },
+  {
+    "group": "both right",
+    "text": "Mera nic expired sho q ho raha he jab k Mera nic 2034 ko expired he bakwas aap",
+    "label": "negative",
+    "language": "roman_urdu",
+    "n_tokens": 18,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.8513033390045166
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.8280326128005981
+    }
+  },
+  {
+    "group": "both right",
+    "text": "very much bad 👎 app. most times not worked",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 9,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9550333619117737
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9947485327720642
+    }
+  },
+  {
+    "group": "both right",
+    "text": "bilkul fasool app hai or Google pixels Devices main nhi chalta mere pas official approved device hai upaisa helpline bolti hai k ham pixel ki devices main operate nahi karty",
+    "label": "negative",
+    "language": "roman_urdu",
+    "n_tokens": 30,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.886012077331543
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9930071830749512
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "I don't like because I always don't receive rewards question answer",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 11,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.647206723690033
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9700976610183716
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "Nice App for checking Jazz numbers and bundles upto 5 Jazz numbers and details related to number. subscribe un subscribe VAS. Tax certificate and many more.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 26,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.7131506204605103
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9642044901847839
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "slower and sometimes not even working",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 6,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.5071062445640564
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9660771489143372
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "very poor network 24 hours there is only 2 hour network and the rest is on sleep mode",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 18,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.5673001408576965
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.988451361656189
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "g Mera upaisa open nhi ho rha service unavailable a rha plz upaisa ka issue solve kryn",
+    "label": "positive",
+    "language": "roman_urdu",
+    "n_tokens": 17,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.515561580657959
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.5162382125854492
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "Filter needs some more atention.. Overall its v. Nice . in audio video mostly Its only TV and LEDs where as audios hi-fi system are needed to be...",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 28,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.8391674160957336
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.8249940276145935
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "Great app recommended!! I have been using on daily basis. Invalid charges for the cancellation when rider doesn't take call. Thrice it has happened. Secondly I'd just say send some promo's to the daily users.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 37,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.5706086158752441
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9604406952857971
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "Really amazing service. So easy to use and makes my life so easy. Even the support is quick and prompt.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 20,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.8521302342414856
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.9921706318855286
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "without foodpanda living is impossible 😝",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 6,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.7492173314094543
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.5865559577941895
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "I am facing issue after latest update whenever application is opened I am unable to give my pin and sign in just because of it I reinstalled it several times but no change",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 33,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.4930381774902344
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9459683299064636
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "Life certificate for Cantonment board is still not available. We still have to go to NADRA office",
+    "label": "neutral",
+    "language": "english",
+    "n_tokens": 17,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.5078226923942566
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.4933529794216156
+    }
+  },
+  {
+    "group": "only LSTM right",
+    "text": "All is OK. Excellent App but sometimes facing difficulties during payments of utility bills",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 14,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.78285813331604
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.859515368938446
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "The app is stuck in a perpetual loop. Asking for feedback when there's no pending feedback",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 16,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.8431996703147888
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.9371345639228821
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "Due to face transfer limit issue",
+    "label": "neutral",
+    "language": "english",
+    "n_tokens": 6,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.9837027788162231
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.4496604800224304
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "sending money is super delayed..it's more than 24hrs but still didn't receive it by the recipient.never again using this app for sending money.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 25,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9803848266601562
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.8825528025627136
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "Poor signal 😔 even a simple text on wastup take 10 minutes around or More. Location East Bedana sharqi Teh chishtian Dist bhawalnagr.kindly be noted this issue.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 28,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.7783188223838806
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.9652823805809021
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "I m unable to login using biometric",
+    "label": "neutral",
+    "language": "english",
+    "n_tokens": 7,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.9122695922851562
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.6309473514556885
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "Due to recent update the app became so amazing, but there is a major issue and that is when when you click on \" SEE DETAILS\" it don't show the status of complaint. kindly resolve this issue.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 36,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.6212918758392334
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.6158036589622498
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "best platform to sale everythig but ad views fluctuate a lot, sometimes very high and sometimes extremely low.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 18,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.6530019044876099
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.991844117641449
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "i am so done with the updates every other month. previously i recommended this app to everyone. but every other month there is an update to install without any prior notice.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 31,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.9385989308357239
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.9956161975860596
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "thenk you Bykia I'm sure they service more options very nice",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 11,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.5835146903991699
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.8229153156280518
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "Ajeeb nashay ma, pta ni konsy charges",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 7,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.8347252607345581
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.7033277750015259
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "app working fine however Uphone net is very slow",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 9,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.664333164691925
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.6410316228866577
+    }
+  },
+  {
+    "group": "only RNN right",
+    "text": "Feedback flashes but when I click on feedback it shows no feedback pending",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 13,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.6956451535224915
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.6653574109077454
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "fix play and win section please 🙏",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 7,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.6308830976486206
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.7933496832847595
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "Good apps, Effective achievement attain by this app. Relief ensure on merit by that complaint cell",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 16,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.9600517749786377
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.5928002595901489
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "I want to complain about the ads playing in the ride booked UI. The ads are constantly draining my data which is annoying and inconvenient.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 25,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.935983419418335
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9503675103187561
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "unable to verify my phone number. i tried call, whatsapp, message method. nothing work. i receive the code but it doesn't recognize the code despite the fact that it's the same one.",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 32,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.7374447584152222
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.9680136442184448
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "App is not working properly sometimes. Its not letting me log in without any reason though all necessary values were put.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 21,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.960791289806366
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9975142478942871
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "the app have no option of daily data package option like dally Baz in others.. I think they should add this because some people are urgently needed data...so this changing is not good....",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 34,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.440758615732193
+    },
+    "lstm": {
+      "label": "positive",
+      "conf": 0.368717223405838
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "bhut eh gatthya app hai AJ subha sy mi open kr RHA n hore worst app just waste of time no stars koi b isko download n kru Jo kry vo review prah ly",
+    "label": "positive",
+    "language": "roman_urdu",
+    "n_tokens": 34,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.9667161703109741
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9969323873519897
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "I'm trying to Make a new account on Sadapay but There's a problem, when I scan the ID card, the app doesn't recognize and read it, what should I Do ?",
+    "label": "neutral",
+    "language": "english",
+    "n_tokens": 31,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.7809135913848877
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9397261142730713
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "i got error failed to initialize liveness control please try again after login and on verify capture details and on when i click any camera button front or back got this error.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 32,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.6553753614425659
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.6893279552459717
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "sar Mera you Paisa app Nahin ban raha hai bada meherban Karke",
+    "label": "positive",
+    "language": "roman_urdu",
+    "n_tokens": 12,
+    "rnn": {
+      "label": "neutral",
+      "conf": 0.5403432250022888
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.7464577555656433
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "It won't let me singup. I am inland citizen and while registering it prompt me \"something went wrong try again\". Developer please show the correct errors as you cant just prompt user with general feedback. Awaiting for a positive response.",
+    "label": "positive",
+    "language": "english",
+    "n_tokens": 40,
+    "rnn": {
+      "label": "negative",
+      "conf": 0.6302129030227661
+    },
+    "lstm": {
+      "label": "negative",
+      "conf": 0.9587756395339966
+    }
+  },
+  {
+    "group": "both wrong",
+    "text": "Internet isuoo pakpattan city Punjab zong service not fast internet why check",
+    "label": "negative",
+    "language": "english",
+    "n_tokens": 12,
+    "rnn": {
+      "label": "positive",
+      "conf": 0.9186580181121826
+    },
+    "lstm": {
+      "label": "neutral",
+      "conf": 0.8709753155708313
+    }
+  }
+]
