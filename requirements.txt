@@ -1,0 +1,9 @@
+# Python 3.12. CPU-only PyTorch is enough: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+google-play-scraper==1.2.7
+onnx==1.23.2
+onnxruntime==1.32.0

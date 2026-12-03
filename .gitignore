@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/.salt
+data/raw/
+results_*_train.log
+.DS_Store

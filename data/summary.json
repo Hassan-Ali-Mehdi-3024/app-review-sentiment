@@ -1,0 +1,71 @@
+{
+  "steps": {
+    "raw": 45631,
+    "after_empty": 45631,
+    "after_urdu_script": 44948,
+    "after_short": 30905,
+    "after_dedupe": 28762
+  },
+  "final": 28762,
+  "labels": {
+    "neutral": 1556,
+    "negative": 16721,
+    "positive": 10485
+  },
+  "languages": {
+    "english": 26023,
+    "roman_urdu": 2739
+  },
+  "splits": {
+    "train": {
+      "neutral": 1089,
+      "positive": 7339,
+      "negative": 11705
+    },
+    "val": {
+      "negative": 2508,
+      "neutral": 233,
+      "positive": 1573
+    },
+    "test": {
+      "negative": 2508,
+      "neutral": 234,
+      "positive": 1573
+    }
+  },
+  "apps": {
+    "Alfa (Bank Alfalah)": 1054,
+    "Bykea": 1356,
+    "Careem": 1398,
+    "Daraz": 1286,
+    "Easypaisa": 1057,
+    "HBL Mobile": 1261,
+    "JazzCash": 1347,
+    "MCB Live": 1078,
+    "Meezan Mobile": 1158,
+    "My Telenor": 1243,
+    "My Zong": 1011,
+    "NayaPay": 1200,
+    "OLX Pakistan": 1240,
+    "Pak Identity (NADRA)": 1057,
+    "PakWheels": 1232,
+    "Pakistan Citizen Portal": 1727,
+    "SIMOSA (Jazz World)": 1094,
+    "SadaPay": 1289,
+    "UBL Digital": 1141,
+    "UPTCL (Ufone/PTCL)": 1059,
+    "UPaisa": 1436,
+    "Zindigi": 1456,
+    "foodpanda": 1582
+  },
+  "date_range": [
+    "2018-09-12",
+    "2026-12-02"
+  ],
+  "vocab_size": 9512,
+  "token_length_p50_p90_p97": [
+    21,
+    76,
+    90
+  ]
+}
