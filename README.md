@@ -2,7 +2,7 @@
 
 Deep Learning, Part B. I collected 28,762 Google Play reviews of 23 Pakistani apps, in English and Roman Urdu, and trained a **plain RNN** and an **LSTM** from scratch to label each review **negative, neutral or positive**. Both models use the same data, splits, vocabulary and sizes, so the only real difference is the recurrent cell.
 
-- **Live demo:** _link added after deployment_
+- **Live demo:** [https://app-review-sentiment.vercel.app](https://app-review-sentiment.vercel.app)
 - **Report (PDF):** [report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf](report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf)
 - **Presentation video:** _link added after recording_
 - **Dataset:** [data/reviews_clean.csv](data/reviews_clean.csv) (28,762 reviews, 6.9 MB)
