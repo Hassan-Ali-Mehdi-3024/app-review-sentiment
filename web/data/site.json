@@ -1,0 +1,784 @@
+{
+ "summary": {
+  "reviews": 28762,
+  "apps": 23,
+  "languages": {
+   "english": 26023,
+   "roman_urdu": 2739
+  },
+  "labels": {
+   "neutral": 1556,
+   "negative": 16721,
+   "positive": 10485
+  },
+  "splits": {
+   "train": {
+    "neutral": 1089,
+    "positive": 7339,
+    "negative": 11705
+   },
+   "val": {
+    "negative": 2508,
+    "neutral": 233,
+    "positive": 1573
+   },
+   "test": {
+    "negative": 2508,
+    "neutral": 234,
+    "positive": 1573
+   }
+  },
+  "date_range": [
+   "2018-09-12",
+   "2026-12-02"
+  ]
+ },
+ "metrics": {
+  "rnn": {
+   "n": 4315,
+   "accuracy": 0.7601390498261877,
+   "macro_f1": 0.5756706743499651,
+   "per_class": {
+    "negative": {
+     "precision": 0.8493975903614458,
+     "recall": 0.8433014354066986,
+     "f1": 0.8463385354141657,
+     "support": 2508
+    },
+    "neutral": {
+     "precision": 0.08176100628930817,
+     "recall": 0.16666666666666666,
+     "f1": 0.10970464135021098,
+     "support": 234
+    },
+    "positive": {
+     "precision": 0.8353115727002968,
+     "recall": 0.715829624920534,
+     "f1": 0.7709688462855186,
+     "support": 1573
+    }
+   },
+   "confusion": [
+    [
+     2115,
+     234,
+     159
+    ],
+    [
+     132,
+     39,
+     63
+    ],
+    [
+     243,
+     204,
+     1126
+    ]
+   ],
+   "by_length": {
+    "3-10": {
+     "n": 1372,
+     "accuracy": 0.7696793002915452,
+     "macro_f1": 0.5628380002186898,
+     "per_class": {
+      "negative": {
+       "precision": 0.7979002624671916,
+       "recall": 0.7037037037037037,
+       "f1": 0.7478474784747847,
+       "support": 432
+      },
+      "neutral": {
+       "precision": 0.05128205128205128,
+       "recall": 0.1509433962264151,
+       "f1": 0.07655502392344497,
+       "support": 53
+      },
+      "positive": {
+       "precision": 0.8910179640718563,
+       "recall": 0.8387824126268321,
+       "f1": 0.8641114982578397,
+       "support": 887
+      }
+     }
+    },
+    "11-25": {
+     "n": 976,
+     "accuracy": 0.742827868852459,
+     "macro_f1": 0.5422129250191331,
+     "per_class": {
+      "negative": {
+       "precision": 0.8600682593856656,
+       "recall": 0.8456375838926175,
+       "f1": 0.8527918781725888,
+       "support": 596
+      },
+      "neutral": {
+       "precision": 0.042735042735042736,
+       "recall": 0.10638297872340426,
+       "f1": 0.06097560975609756,
+       "support": 47
+      },
+      "positive": {
+       "precision": 0.7912087912087912,
+       "recall": 0.6486486486486487,
+       "f1": 0.7128712871287128,
+       "support": 333
+      }
+     }
+    },
+    "26-50": {
+     "n": 858,
+     "accuracy": 0.7517482517482518,
+     "macro_f1": 0.5436991360752877,
+     "per_class": {
+      "negative": {
+       "precision": 0.8523809523809524,
+       "recall": 0.8675282714054927,
+       "f1": 0.8598879103282626,
+       "support": 619
+      },
+      "neutral": {
+       "precision": 0.12244897959183673,
+       "recall": 0.20689655172413793,
+       "f1": 0.15384615384615385,
+       "support": 58
+      },
+      "positive": {
+       "precision": 0.7384615384615385,
+       "recall": 0.5303867403314917,
+       "f1": 0.617363344051447,
+       "support": 181
+      }
+     }
+    },
+    "51+": {
+     "n": 1109,
+     "accuracy": 0.7700631199278629,
+     "macro_f1": 0.5094310710167476,
+     "per_class": {
+      "negative": {
+       "precision": 0.8622620380739082,
+       "recall": 0.8943089430894309,
+       "f1": 0.8779931584948689,
+       "support": 861
+      },
+      "neutral": {
+       "precision": 0.1320754716981132,
+       "recall": 0.18421052631578946,
+       "f1": 0.15384615384615385,
+       "support": 76
+      },
+      "positive": {
+       "precision": 0.6363636363636364,
+       "recall": 0.4069767441860465,
+       "f1": 0.49645390070921985,
+       "support": 172
+      }
+     }
+    }
+   },
+   "by_language": {
+    "english": {
+     "n": 3911,
+     "accuracy": 0.7604193300946049,
+     "macro_f1": 0.5806786067851789,
+     "per_class": {
+      "negative": {
+       "precision": 0.8481699051061907,
+       "recall": 0.8428378985181859,
+       "f1": 0.8454954954954955,
+       "support": 2227
+      },
+      "neutral": {
+       "precision": 0.08783783783783784,
+       "recall": 0.17333333333333334,
+       "f1": 0.11659192825112108,
+       "support": 225
+      },
+      "positive": {
+       "precision": 0.8437001594896332,
+       "recall": 0.7251542152159013,
+       "f1": 0.77994839660892,
+       "support": 1459
+      }
+     }
+    },
+    "roman_urdu": {
+     "n": 404,
+     "accuracy": 0.7574257425742574,
+     "macro_f1": 0.5022975829427442,
+     "per_class": {
+      "negative": {
+       "precision": 0.8592057761732852,
+       "recall": 0.8469750889679716,
+       "f1": 0.8530465949820788,
+       "support": 281
+      },
+      "neutral": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "support": 9
+      },
+      "positive": {
+       "precision": 0.723404255319149,
+       "recall": 0.5964912280701754,
+       "f1": 0.6538461538461539,
+       "support": 114
+      }
+     }
+    }
+   },
+   "negation_reviews": {
+    "n": 2035,
+    "accuracy": 0.7597051597051597,
+    "macro_f1": 0.46236257717468043,
+    "per_class": {
+     "negative": {
+      "precision": 0.8653036680697535,
+      "recall": 0.8849938499384994,
+      "f1": 0.8750380054727881,
+      "support": 1626
+     },
+     "neutral": {
+      "precision": 0.10526315789473684,
+      "recall": 0.176,
+      "f1": 0.1317365269461078,
+      "support": 125
+     },
+     "positive": {
+      "precision": 0.5214723926380368,
+      "recall": 0.2992957746478873,
+      "f1": 0.38031319910514544,
+      "support": 284
+     }
+    }
+   },
+   "no_negation_reviews": {
+    "n": 2280,
+    "accuracy": 0.7605263157894737,
+    "macro_f1": 0.574281242853702,
+    "per_class": {
+     "negative": {
+      "precision": 0.8174123337363967,
+      "recall": 0.7664399092970522,
+      "f1": 0.7911059098888239,
+      "support": 882
+     },
+     "neutral": {
+      "precision": 0.06343283582089553,
+      "recall": 0.1559633027522936,
+      "f1": 0.09018567639257294,
+      "support": 109
+     },
+     "positive": {
+      "precision": 0.8784810126582279,
+      "recall": 0.8076027928626842,
+      "f1": 0.841552142279709,
+      "support": 1289
+     }
+    }
+   },
+   "params": 981027,
+   "best_epoch": 8,
+   "epochs_run": 12,
+   "seconds_per_epoch": 31.575
+  },
+  "lstm": {
+   "n": 4315,
+   "accuracy": 0.7935110081112399,
+   "macro_f1": 0.6077157232963187,
+   "per_class": {
+    "negative": {
+     "precision": 0.8700243704305443,
+     "recall": 0.854066985645933,
+     "f1": 0.8619718309859155,
+     "support": 2508
+    },
+    "neutral": {
+     "precision": 0.13142857142857142,
+     "recall": 0.19658119658119658,
+     "f1": 0.15753424657534246,
+     "support": 234
+    },
+    "positive": {
+     "precision": 0.8223552894211577,
+     "recall": 0.7857596948506039,
+     "f1": 0.8036410923276983,
+     "support": 1573
+    }
+   },
+   "confusion": [
+    [
+     2142,
+     171,
+     195
+    ],
+    [
+     116,
+     46,
+     72
+    ],
+    [
+     204,
+     133,
+     1236
+    ]
+   ],
+   "by_length": {
+    "3-10": {
+     "n": 1372,
+     "accuracy": 0.8097667638483965,
+     "macro_f1": 0.5767236280142732,
+     "per_class": {
+      "negative": {
+       "precision": 0.8174807197943444,
+       "recall": 0.7361111111111112,
+       "f1": 0.7746650426309378,
+       "support": 432
+      },
+      "neutral": {
+       "precision": 0.06097560975609756,
+       "recall": 0.09433962264150944,
+       "f1": 0.07407407407407407,
+       "support": 53
+      },
+      "positive": {
+       "precision": 0.8745837957824639,
+       "recall": 0.8883878241262683,
+       "f1": 0.8814317673378076,
+       "support": 887
+      }
+     }
+    },
+    "11-25": {
+     "n": 976,
+     "accuracy": 0.7694672131147541,
+     "macro_f1": 0.5859239454254188,
+     "per_class": {
+      "negative": {
+       "precision": 0.8816254416961131,
+       "recall": 0.837248322147651,
+       "f1": 0.8588640275387264,
+       "support": 596
+      },
+      "neutral": {
+       "precision": 0.1134020618556701,
+       "recall": 0.23404255319148937,
+       "f1": 0.1527777777777778,
+       "support": 47
+      },
+      "positive": {
+       "precision": 0.7699680511182109,
+       "recall": 0.7237237237237237,
+       "f1": 0.7461300309597523,
+       "support": 333
+      }
+     }
+    },
+    "26-50": {
+     "n": 858,
+     "accuracy": 0.796037296037296,
+     "macro_f1": 0.5986291006792571,
+     "per_class": {
+      "negative": {
+       "precision": 0.8896103896103896,
+       "recall": 0.8852988691437803,
+       "f1": 0.8874493927125506,
+       "support": 619
+      },
+      "neutral": {
+       "precision": 0.175,
+       "recall": 0.2413793103448276,
+       "f1": 0.2028985507246377,
+       "support": 58
+      },
+      "positive": {
+       "precision": 0.7469135802469136,
+       "recall": 0.6685082872928176,
+       "f1": 0.7055393586005831,
+       "support": 181
+      }
+     }
+    },
+    "51+": {
+     "n": 1109,
+     "accuracy": 0.7926059513074842,
+     "macro_f1": 0.5512846346524434,
+     "per_class": {
+      "negative": {
+       "precision": 0.8720538720538721,
+       "recall": 0.9024390243902439,
+       "f1": 0.886986301369863,
+       "support": 861
+      },
+      "neutral": {
+       "precision": 0.17582417582417584,
+       "recall": 0.21052631578947367,
+       "f1": 0.19161676646706588,
+       "support": 76
+      },
+      "positive": {
+       "precision": 0.6771653543307087,
+       "recall": 0.5,
+       "f1": 0.5752508361204013,
+       "support": 172
+      }
+     }
+    }
+   },
+   "by_language": {
+    "english": {
+     "n": 3911,
+     "accuracy": 0.7977499360777295,
+     "macro_f1": 0.6148109011699413,
+     "per_class": {
+      "negative": {
+       "precision": 0.8707328174783796,
+       "recall": 0.8590031432420296,
+       "f1": 0.8648282097649186,
+       "support": 2227
+      },
+      "neutral": {
+       "precision": 0.13595166163141995,
+       "recall": 0.2,
+       "f1": 0.1618705035971223,
+       "support": 225
+      },
+      "positive": {
+       "precision": 0.8402024584237165,
+       "recall": 0.796435915010281,
+       "f1": 0.8177339901477833,
+       "support": 1459
+      }
+     }
+    },
+    "roman_urdu": {
+     "n": 404,
+     "accuracy": 0.7524752475247525,
+     "macro_f1": 0.5142450142450142,
+     "per_class": {
+      "negative": {
+       "precision": 0.8641509433962264,
+       "recall": 0.8149466192170819,
+       "f1": 0.8388278388278388,
+       "support": 281
+      },
+      "neutral": {
+       "precision": 0.05263157894736842,
+       "recall": 0.1111111111111111,
+       "f1": 0.07142857142857142,
+       "support": 9
+      },
+      "positive": {
+       "precision": 0.6166666666666667,
+       "recall": 0.6491228070175439,
+       "f1": 0.6324786324786325,
+       "support": 114
+      }
+     }
+    }
+   },
+   "negation_reviews": {
+    "n": 2035,
+    "accuracy": 0.7926289926289927,
+    "macro_f1": 0.5177048828888496,
+    "per_class": {
+     "negative": {
+      "precision": 0.8762641284949435,
+      "recall": 0.9059040590405905,
+      "f1": 0.8908376171756879,
+      "support": 1626
+     },
+     "neutral": {
+      "precision": 0.16875,
+      "recall": 0.216,
+      "f1": 0.18947368421052632,
+      "support": 125
+     },
+     "positive": {
+      "precision": 0.5824742268041238,
+      "recall": 0.397887323943662,
+      "f1": 0.47280334728033474,
+      "support": 284
+     }
+    }
+   },
+   "no_negation_reviews": {
+    "n": 2280,
+    "accuracy": 0.7942982456140351,
+    "macro_f1": 0.5987238391850157,
+    "per_class": {
+     "negative": {
+      "precision": 0.8565941101152369,
+      "recall": 0.7585034013605442,
+      "f1": 0.8045700541190619,
+      "support": 882
+     },
+     "neutral": {
+      "precision": 0.1,
+      "recall": 0.1743119266055046,
+      "f1": 0.12709030100334448,
+      "support": 109
+     },
+     "positive": {
+      "precision": 0.8579067990832697,
+      "recall": 0.8712179984484096,
+      "f1": 0.8645111624326405,
+      "support": 1289
+     }
+    }
+   },
+   "params": 1069347,
+   "best_epoch": 9,
+   "epochs_run": 13,
+   "seconds_per_epoch": 56.33076923076924
+  },
+  "agreement": {
+   "same_prediction": 0.8173812282734647,
+   "both_right": 0.7028968713789108,
+   "only_lstm_right": 0.09061413673232908,
+   "only_rnn_right": 0.05724217844727694,
+   "both_wrong": 0.1492468134414832
+  },
+  "test_size": 4315,
+  "test_labels": {
+   "negative": 2508,
+   "neutral": 234,
+   "positive": 1573
+  },
+  "test_languages": {
+   "english": 3911,
+   "roman_urdu": 404
+  }
+ },
+ "examples": [
+  {
+   "group": "both right",
+   "text": "very much bad 👎 app. most times not worked",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 9,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.9550333619117737
+   },
+   "lstm": {
+    "label": "negative",
+    "conf": 0.9947485327720642
+   }
+  },
+  {
+   "group": "both right",
+   "text": "Top of the notch app among Pakistani Banks App",
+   "label": "positive",
+   "language": "english",
+   "n_tokens": 9,
+   "rnn": {
+    "label": "positive",
+    "conf": 0.9443899393081665
+   },
+   "lstm": {
+    "label": "positive",
+    "conf": 0.993274450302124
+   }
+  },
+  {
+   "group": "both right",
+   "text": "most annoying and fazool cash app. takes super long to connect and disconnects so many times. worst app ever. easy paisa and jazz cash way better",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 26,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.8955914974212646
+   },
+   "lstm": {
+    "label": "negative",
+    "conf": 0.9985699653625488
+   }
+  },
+  {
+   "group": "only LSTM right",
+   "text": "slower and sometimes not even working",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 6,
+   "rnn": {
+    "label": "neutral",
+    "conf": 0.5071062445640564
+   },
+   "lstm": {
+    "label": "negative",
+    "conf": 0.9660771489143372
+   }
+  },
+  {
+   "group": "only LSTM right",
+   "text": "Really amazing service. So easy to use and makes my life so easy. Even the support is quick and prompt.",
+   "label": "positive",
+   "language": "english",
+   "n_tokens": 20,
+   "rnn": {
+    "label": "neutral",
+    "conf": 0.8521302342414856
+   },
+   "lstm": {
+    "label": "positive",
+    "conf": 0.9921706318855286
+   }
+  },
+  {
+   "group": "only LSTM right",
+   "text": "All is OK. Excellent App but sometimes facing difficulties during payments of utility bills",
+   "label": "positive",
+   "language": "english",
+   "n_tokens": 14,
+   "rnn": {
+    "label": "neutral",
+    "conf": 0.78285813331604
+   },
+   "lstm": {
+    "label": "positive",
+    "conf": 0.859515368938446
+   }
+  },
+  {
+   "group": "only RNN right",
+   "text": "app working fine however Uphone net is very slow",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 9,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.664333164691925
+   },
+   "lstm": {
+    "label": "positive",
+    "conf": 0.6410316228866577
+   }
+  },
+  {
+   "group": "only RNN right",
+   "text": "sending money is super delayed..it's more than 24hrs but still didn't receive it by the recipient.never again using this app for sending money.",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 25,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.9803848266601562
+   },
+   "lstm": {
+    "label": "neutral",
+    "conf": 0.8825528025627136
+   }
+  },
+  {
+   "group": "both wrong",
+   "text": "App is not working properly sometimes. Its not letting me log in without any reason though all necessary values were put.",
+   "label": "positive",
+   "language": "english",
+   "n_tokens": 21,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.960791289806366
+   },
+   "lstm": {
+    "label": "negative",
+    "conf": 0.9975142478942871
+   }
+  },
+  {
+   "group": "both wrong",
+   "text": "bhut eh gatthya app hai AJ subha sy mi open kr RHA n hore worst app just waste of time no stars koi b isko download n kru Jo kry vo review prah ly",
+   "label": "positive",
+   "language": "roman_urdu",
+   "n_tokens": 34,
+   "rnn": {
+    "label": "negative",
+    "conf": 0.9667161703109741
+   },
+   "lstm": {
+    "label": "negative",
+    "conf": 0.9969323873519897
+   }
+  },
+  {
+   "group": "both wrong",
+   "text": "unable to verify my phone number. i tried call, whatsapp, message method. nothing work. i receive the code but it doesn't recognize the code despite the fact that it's the same one.",
+   "label": "negative",
+   "language": "english",
+   "n_tokens": 32,
+   "rnn": {
+    "label": "neutral",
+    "conf": 0.7374447584152222
+   },
+   "lstm": {
+    "label": "neutral",
+    "conf": 0.9680136442184448
+   }
+  }
+ ],
+ "chips": [
+  "app acha hai lekin login bohat slow hai",
+  "Very easy to use, money transfer in seconds",
+  "not good at all, money stuck for three days",
+  "pehle acha tha ab bilkul bakwas ho gaya hai",
+  "customer support ne masla hal kar diya shukriya",
+  "theek hai, kuch features ki kami hai",
+  "Worst app ever. OTP never comes 😡"
+ ],
+ "findings": [
+  {
+   "cell": "lstm",
+   "title": "Where the LSTM did better",
+   "points": [
+    "Higher scores on the test set: macro-F1 0.608 against 0.576, accuracy 79.4% against 76.0%. It is ahead on all three classes.",
+    "Long reviews: over 50 tokens the plain RNN falls to 0.509 macro-F1, the LSTM keeps 0.551. Its biggest lead is on 26–50 tokens (0.599 against 0.544).",
+    "Reviews with a negation word (not, never, nahi, nhi…): 0.518 against 0.462. It read “never had a single problem, very smooth” as positive; the RNN said negative.",
+    "When only one model is right, it is the LSTM on 9.1% of test reviews and the RNN on 5.7%."
+   ]
+  },
+  {
+   "cell": "rnn",
+   "title": "Where the plain RNN held up, and where both struggled",
+   "points": [
+    "The RNN trains about 1.8 times faster (32 s against 56 s an epoch on one CPU thread), and on short reviews of 3–10 tokens the gap is small (0.563 against 0.577).",
+    "The two models give the same answer on 82% of test reviews.",
+    "Neutral (3-star) reviews beat both: F1 0.11 and 0.16. Many 3-star reviews read like a complaint or like praise, so the star label is a weak guide here.",
+    "Roman Urdu is harder for both (0.50 and 0.51 against 0.58 and 0.62 in English). It is only 9.5% of the data and spelled many ways (nahi, nhi, nai). Both called “pehle acha tha ab bilkul bakwas ho gaya hai” positive."
+   ]
+  }
+ ],
+ "steps": [
+  "Picked 23 apps that people in Pakistan use every day: mobile wallets, banks, telecom, shopping, rides, food delivery and two government apps.",
+  "Downloaded their public reviews from the Pakistan Play Store with the google-play-scraper Python package on 3 December 2026: up to 1,500 newest and 500 most relevant reviews per app (45,631 reviews in total).",
+  "Saved only the text, stars, date, app and app version. No names, profile pictures or review ids. Links, emails and every number of 7 or more digits (phones, accounts, CNICs, order numbers) were masked.",
+  "Removed reviews mostly in Urdu script, reviews shorter than 3 tokens (\"good app\", \"👍\") and exact duplicates, leaving 28,762 reviews.",
+  "Turned stars into labels: 1-2 stars negative, 3 neutral, 4-5 positive. Stars are a noisy label: some people write a complaint and still give 5 stars.",
+  "Tagged each review English or Roman Urdu with a simple list of common Roman Urdu words, then made one fixed 70/15/15 split (stratified by label, seed 42) that both models use."
+ ],
+ "links": [
+  {
+   "label": "Code, weights and README",
+   "url": null,
+   "text": "GitHub link added after the upload"
+  },
+  {
+   "label": "Report (PDF)",
+   "url": "report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf",
+   "text": "Read the report"
+  },
+  {
+   "label": "Presentation video",
+   "url": null,
+   "text": "YouTube link added after recording"
+  },
+  {
+   "label": "Dataset (CSV, 28,762 reviews)",
+   "url": "data/reviews_clean.csv",
+   "text": "Download reviews_clean.csv"
+  }
+ ],
+ "linkedin_note": "Due to legal commitments with the company where I work, I can't use my LinkedIn for personal use while I'm employed there."
+}

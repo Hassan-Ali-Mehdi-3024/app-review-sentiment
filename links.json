@@ -1,0 +1,13 @@
+{
+  "links": [
+    {"label": "Code, weights and README", "url": null, "text": "GitHub link added after the upload"},
+    {"label": "Report (PDF)", "url": "report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf", "text": "Read the report"},
+    {"label": "Presentation video", "url": null, "text": "YouTube link added after recording"},
+    {"label": "Dataset (CSV, 28,762 reviews)", "url": "data/reviews_clean.csv", "text": "Download reviews_clean.csv"}
+  ],
+  "linkedin_note": "Due to legal commitments with the company where I work, I can't use my LinkedIn for personal use while I'm employed there.",
+  "planned": {
+    "github": "https://github.com/Hassan-Ali-Mehdi-3024/app-review-sentiment",
+    "vercel_project": "app-review-sentiment"
+  }
+}

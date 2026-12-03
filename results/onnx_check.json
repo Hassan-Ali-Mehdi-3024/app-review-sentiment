@@ -1,0 +1,14 @@
+{
+  "rnn": {
+    "max_prob_diff": 3.069639205932617e-06,
+    "label_mismatches": 0,
+    "reviews_checked": 4315,
+    "onnx_kb": 3834
+  },
+  "lstm": {
+    "max_prob_diff": 5.8710575103759766e-06,
+    "label_mismatches": 0,
+    "reviews_checked": 4315,
+    "onnx_kb": 4179
+  }
+}

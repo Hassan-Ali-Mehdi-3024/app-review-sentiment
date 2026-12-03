@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakistani App Review Sentiment: RNN vs LSTM</title>
+<meta name="description" content="A plain RNN and an LSTM trained from scratch on Google Play reviews of Pakistani apps, in English and Roman Urdu. Type a review and compare both models in your browser.">
+<meta name="author" content="Hassan Ali Mehdi">
+<meta property="og:title" content="Pakistani App Review Sentiment: RNN vs LSTM">
+<meta property="og:description" content="Two recurrent models, one dataset of Play Store reviews I collected myself. Try them in the browser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">App Review Sentiment</a>
+    <nav aria-label="Sections">
+      <a href="#try">Try it</a>
+      <a href="#results">Results</a>
+      <a href="#examples">Examples</a>
+      <a href="#data">Data</a>
+      <a href="#links">Links</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <h1>Pakistani App Review Sentiment: <span class="rnn-ink">RNN</span> vs <span class="lstm-ink">LSTM</span></h1>
+    <p class="lead">I collected <b data-k="reviews">28,762</b> Google Play reviews of <b data-k="apps">23</b> Pakistani apps (wallets, banks, telecom, shopping, rides and two government apps), many of them in Roman Urdu. Then I trained a plain RNN and an LSTM from scratch to tell whether a review is negative, neutral or positive. Both models run right here in your browser.</p>
+    <dl class="facts">
+      <div><dt>Plain RNN, test macro-F1</dt><dd class="rnn-ink" data-k="rnn_f1">–</dd></div>
+      <div><dt>LSTM, test macro-F1</dt><dd class="lstm-ink" data-k="lstm_f1">–</dd></div>
+      <div><dt>Test reviews</dt><dd data-k="test_size">–</dd></div>
+      <div><dt>Roman Urdu share</dt><dd data-k="ru_share">–</dd></div>
+    </dl>
+  </section>
+
+  <section id="try" class="band">
+    <div class="wrap">
+      <h2>Try it</h2>
+      <p class="note">Write a review the way people do on the Play Store, in English, Roman Urdu or both. Nothing is sent anywhere: the models are small ONNX files that run on this page.</p>
+      <div class="try">
+        <div class="input">
+          <label for="review" class="lbl">Your review</label>
+          <textarea id="review" rows="4" maxlength="600" placeholder="e.g. app acha hai lekin login bohat slow hai">paise kat gaye lekin transfer nahi hua, customer care bhi jawab nahi deti</textarea>
+          <div class="row">
+            <button id="go" class="go" type="button">Classify</button>
+            <span class="status" id="status" role="status">Loading the two models…</span>
+          </div>
+          <p class="lbl">Or pick one</p>
+          <div class="chips" id="chips"></div>
+        </div>
+        <div class="outputs" aria-live="polite">
+          <article class="model rnn" id="out-rnn">
+            <h3>Plain RNN</h3>
+            <p class="verdict" data-slot="verdict">–</p>
+            <div class="bars" data-slot="bars"></div>
+          </article>
+          <article class="model lstm" id="out-lstm">
+            <h3>LSTM</h3>
+            <p class="verdict" data-slot="verdict">–</p>
+            <div class="bars" data-slot="bars"></div>
+          </article>
+          <p class="meta" id="meta"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="wrap">
+    <h2>How the two models did</h2>
+    <p class="note">Same held-out test set for both, never seen during training or when picking the best epoch. Macro-F1 is the main score because the classes are uneven: neutral (3-star) reviews are only about 5% of the data.</p>
+    <div class="scroll"><table class="metrics" id="metrics"></table></div>
+    <figure>
+      <img src="figures/training_curves.png" alt="Training and validation loss, and validation macro-F1 per epoch, for both models" loading="lazy" width="1350" height="510">
+      <figcaption>Training curves. Dashed lines are training loss, solid lines validation loss.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/confusion_matrices.png" alt="Confusion matrices of the plain RNN and the LSTM on the test set" loading="lazy" width="1200" height="510">
+      <figcaption>Where each model's test predictions went. Rows are the label from the stars, columns the prediction.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/length_and_language.png" alt="Macro-F1 by review length and by language for both models" loading="lazy" width="1350" height="480">
+      <figcaption>Scores split by review length (in tokens) and by language.</figcaption>
+    </figure>
+    <div class="findings" id="findings"></div>
+  </section>
+
+  <section id="examples" class="band">
+    <div class="wrap">
+      <h2>Real test reviews</h2>
+      <p class="note">Picked from the test set to show where the models agree and where they don't. Phone and account numbers were masked when the data was collected.</p>
+      <div class="ex-filter" role="group" aria-label="Filter examples" id="exfilter"></div>
+      <ol class="examples" id="exlist"></ol>
+    </div>
+  </section>
+
+  <section id="data" class="wrap">
+    <h2>How I collected the data</h2>
+    <ol class="steps" id="steps"></ol>
+    <div class="scroll"><table class="split" id="splittable"></table></div>
+  </section>
+
+  <section id="links" class="band">
+    <div class="wrap">
+      <h2>Links</h2>
+      <ul class="links" id="linklist"></ul>
+      <p class="li-note" id="linkedin"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Hassan Ali Mehdi · SU92-BSCSM-F23-211 · BS Computer Science (7A), Superior University, Lahore · Deep Learning, Dr. Munir Ahmad · December 2026</p>
+</footer>
+
+<script src="lib/onnxruntime-web-1.20.1/ort.wasm.min.js"></script>
+<script src="tokenizer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
