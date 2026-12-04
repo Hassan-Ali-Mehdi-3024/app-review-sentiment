@@ -12,8 +12,13 @@
     },
     {
       "label": "Presentation video",
-      "url": null,
-      "text": "YouTube link added after recording"
+      "url": "https://youtu.be/8OMMnl00S2Q",
+      "text": "Watch on YouTube (3:37)"
+    },
+    {
+      "label": "Video, second copy (MP4)",
+      "url": "https://github.com/Hassan-Ali-Mehdi-3024/app-review-sentiment/releases/download/v1.0/Pakistani_App_Review_Sentiment_film_1080p60.mp4",
+      "text": "Download the film (31 MB)"
     },
     {
       "label": "Dataset (CSV, 28,762 reviews)",

@@ -4,7 +4,7 @@ Deep Learning, Part B. I collected 28,762 Google Play reviews of 23 Pakistani ap
 
 - **Live demo:** [https://app-review-sentiment.vercel.app](https://app-review-sentiment.vercel.app)
 - **Report (PDF):** [report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf](report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf)
-- **Presentation video:** _link added after recording_
+- **Presentation video:** [https://youtu.be/8OMMnl00S2Q](https://youtu.be/8OMMnl00S2Q) (second copy: [MP4 in the v1.0 release](https://github.com/Hassan-Ali-Mehdi-3024/app-review-sentiment/releases/download/v1.0/Pakistani_App_Review_Sentiment_film_1080p60.mp4))
 - **Dataset:** [data/reviews_clean.csv](data/reviews_clean.csv) (28,762 reviews, 6.9 MB)
 
 **LinkedIn:** Due to legal commitments with the company where I work, I can't use my LinkedIn for personal use while I'm employed there.
