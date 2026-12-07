@@ -1,6 +1,6 @@
 # Pakistani App Review Sentiment: RNN vs LSTM
 
-Deep Learning, Part B. I collected 28,762 Google Play reviews of 23 Pakistani apps, in English and Roman Urdu, and trained a **plain RNN** and an **LSTM** from scratch to label each review **negative, neutral or positive**. Both models use the same data, splits, vocabulary and sizes, so the only real difference is the recurrent cell.
+I collected 28,762 Google Play reviews of 23 Pakistani apps, in English and Roman Urdu, and trained a **plain RNN** and an **LSTM** from scratch to label each review **negative, neutral or positive**. Both models use the same data, splits, vocabulary and sizes, so the only real difference is the recurrent cell.
 
 - **Live demo:** [https://app-review-sentiment.vercel.app](https://app-review-sentiment.vercel.app)
 - **Report (PDF):** [report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf](report/Hassan_Ali_Mehdi_RNN_vs_LSTM_report.pdf)
@@ -117,4 +117,4 @@ cd web && python -m http.server 8000     # then open http://localhost:8000
 
 Code is MIT licensed. The review texts belong to their writers; they are shared here only for study, with personal details removed.
 
-Hassan Ali Mehdi · SU92-BSCSM-F23-211 · BS Computer Science (7A), Superior University, Lahore · Deep Learning, Dr. Munir Ahmad
+[Hassan Ali Mehdi](https://hassanalimehdi.com/about/) · December 2026
