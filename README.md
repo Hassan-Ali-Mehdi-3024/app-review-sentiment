@@ -117,4 +117,4 @@ cd web && python -m http.server 8000     # then open http://localhost:8000
 
 Code is MIT licensed. The review texts belong to their writers; they are shared here only for study, with personal details removed.
 
-[Hassan Ali Mehdi](https://hassanalimehdi.com/about/) · December 2026
+[Hassan Ali Mehdi](https://hassanalimehdi.com/about/)
